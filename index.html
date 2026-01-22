@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="cs">
+<head>
+<meta charset="UTF-8">
+<title>Flying Wave</title>
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<h1>Flying Wave</h1>
+
+<div class="ui">
+    <div class="colors" id="colorPicker"></div>
+    <button onclick="changeDifficulty()">Difficulty: <span id="diffText">Easy</span></button>
+    <button onclick="startGame()">Start</button>
+</div>
+
+<canvas id="game" width="800" height="400"></canvas>
+
+<script src="classes/Player.js"></script>
+<script src="classes/Obstacle.js"></script>
+<script src="classes/EndWall.js"></script>
+<script src="script.js"></script>
+
+</body>
+</html>
