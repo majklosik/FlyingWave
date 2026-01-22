@@ -36,9 +36,9 @@ function saveBestScores(scores) {
 
 // Obtiznosti
 const difficulties = [
-    { name: "Easy", speed: 3, gap: 250 },
-    { name: "Medium", speed: 3, gap: 200 },
-    { name: "Hard", speed: 3, gap: 170 }
+    { name: "Easy", speed: 4, gap: 250 },
+    { name: "Medium", speed: 4, gap: 200 },
+    { name: "Hard", speed: 4, gap: 170 }
 ];
 
 // Generace Levelu
