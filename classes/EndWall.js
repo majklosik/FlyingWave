@@ -1,7 +1,7 @@
 class EndWall {
     constructor(x) {
         this.x = x;
-        this.width = 30;
+        this.width = 50;
     }
 
     update() {
@@ -16,4 +16,5 @@ class EndWall {
     check(player) {
         if (player.x + player.size > this.x) win();
     }
+
 }
