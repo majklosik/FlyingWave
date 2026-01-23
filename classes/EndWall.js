@@ -1,7 +1,7 @@
 class EndWall {
     constructor(x) {
         this.x = x;
-        this.width = 50;
+        this.width = 30;
     }
 
     update() {
@@ -18,3 +18,4 @@ class EndWall {
     }
 
 }
+
