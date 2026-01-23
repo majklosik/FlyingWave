@@ -1,7 +1,7 @@
 // Zakladni nastaveni 
 const canvas = document.getElementById("game");
 const ctx = canvas.getContext("2d");
-const LEVEL_LENGTH = 12000; // Level je 2× delší
+const LEVEL_LENGTH = 12000;
 const colors = ["#00ffff", "#ff00ff", "#ffff00", "#00ff00", "#ff6600"];
 const colorPicker = document.getElementById("colorPicker");
 const diffText = document.getElementById("diffText");
@@ -36,9 +36,9 @@ function saveBestScores(scores) {
 
 // Obtiznosti
 const difficulties = [
-    { name: "Easy", speed: 6, gap: 250 },
-    { name: "Medium", speed: 6, gap: 200 },
-    { name: "Hard", speed: 6, gap: 170 }
+    { name: "Easy", speed: 7, gap: 250 },
+    { name: "Medium", speed: 7, gap: 200 },
+    { name: "Hard", speed: 7, gap: 170 }
 ];
 
 // Generace Levelu
@@ -230,4 +230,5 @@ document.addEventListener("keyup", e => {
         player.dirY = 1;
     }
 });
+
 
