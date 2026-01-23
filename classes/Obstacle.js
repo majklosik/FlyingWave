@@ -1,7 +1,7 @@
 class Obstacle {
     constructor(x, gapY, gapSize) {
         this.x = x;
-        this.width = 40;
+        this.width = 50;
         this.gapY = gapY;
         this.gapSize = gapSize;
     }
@@ -26,4 +26,5 @@ class Obstacle {
             )
         );
     }
+
 }
