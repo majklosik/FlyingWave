@@ -34,7 +34,7 @@ function saveBestScores(scores) {
     } catch {}
 }
 
-// Obtiznosti
+// Obtiznosti, muzeme upravit rychlost a velikost del
 const difficulties = [
     { name: "Easy", speed: 10, gap: 250 },
     { name: "Medium", speed: 12, gap: 200 },
@@ -55,18 +55,18 @@ const levelDesign = [
 
 // Barvy na vyber
 colors.forEach(color => {
-    const div = document.createElement("div");
+    const div = document.createElement("div"); //vytvori  element div
     div.className = "color";
     div.style.background = color;
 
-    div.onclick = () => {
+    div.onclick = () => { // pri kliknuti nastavi tu barvu a nastavi ji na aktivni, pokud uz je nejaka aktivni tak ji odstrani.
         waveColor = color;
         document.querySelectorAll(".color").forEach(c => c.classList.remove("active"));
         div.classList.add("active");
     };
 
     if (color === waveColor) div.classList.add("active");
-    colorPicker.appendChild(div);
+    colorPicker.appendChild(div); // presune element div na konec 
 });
 
 // Obtiznost
@@ -78,7 +78,7 @@ function changeDifficulty() {
 // Start
 function startGame() {
     obstacles = [];
-    player = new Player();
+    player = new Player(); 
     distance = 0;
     gameRunning = true;
     gameState = "playing";
@@ -230,6 +230,7 @@ document.addEventListener("keyup", e => {
         player.dirY = 1;
     }
 });
+
 
 
 
