@@ -36,9 +36,9 @@ function saveBestScores(scores) {
 
 // Obtiznosti, muzeme upravit rychlost a velikost del
 const difficulties = [
-    { name: "Easy", speed: 10, gap: 250 },
-    { name: "Medium", speed: 12, gap: 200 },
-    { name: "Hard", speed: 14, gap: 150 }
+    { name: "Easy", speed: 3, gap: 250 },
+    { name: "Medium", speed: 5, gap: 200 },
+    { name: "Hard", speed: 7, gap: 150 }
 ];
 
 // Generace Levelu
@@ -230,6 +230,7 @@ document.addEventListener("keyup", e => {
         player.dirY = 1;
     }
 });
+
 
 
 
